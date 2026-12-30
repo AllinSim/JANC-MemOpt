@@ -95,6 +95,10 @@ V3a regression passed
 
 第一个子步保留初始状态并写入独立的中间状态。第二和第三子步在对流 kernel 完成所有邻域读取后原地复用该状态。两个 kernel 之间唯一的全网格工作数组是 13 通道的对流残差。
 
+## 论文源文件
+
+skill 使用 manuscript/elsarticle_submission/main_5p_2col.tex 作为权威论文源文件。
+
 ## 显存效率分析 skill
 
 skill 位于：

@@ -95,6 +95,10 @@ Each TVD-RK3 stage launches two kernels.
 
 The first stage preserves the initial state and writes a separate intermediate state. Stages two and three reuse that state in place after the convection kernel has finished reading neighboring cells. The only full-grid work array between the two kernels is the 13-channel convective residual.
 
+## Paper source
+
+The skill uses manuscript/elsarticle_submission/main_5p_2col.tex as its authoritative paper source.
+
 ## Memory-efficiency skill
 
 The skill is available at:
